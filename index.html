@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tapestry Store - Handcrafted Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Sans', serif; }
+        h4, p { margin: 8px 0 0 0 !important; }
+        .bg-cream { background-color: #FDFBF7; }
+        .bg-gold { background-color: #F4E07D; }
+        .text-gold { color: #D4AF37; }
+        img, a, button, *>img, .cs-round { border-radius: 0.5rem !important; }
+        [x-cloak] { display: none !important; }
+    </style>
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden" x-data="{ page: 'home' }">
+
+    <section class="p-4 md:px-24 fixed top-4 z-50 w-full">
+        <nav class="border-b border-gray-100 py-2 px-2 md:px-8 lg:px-12 flex items-center justify-between bg-white/90 backdrop-blur-md sticky top-0 z-50 rounded-lg shadow-lg">
+            <button id="mobile-menu-btn" class="md:hidden flex items-center justify-center">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+
+            <div class="hidden md:flex items-center space-x-6 text-sm font-medium">
+                <a href="#" class="hover:text-gold transition">Home</a>
+                <a href="#" class="hover:text-gold transition">Shops</a>
+                <a href="#" class="hover:text-gold transition">Collections</a>
+            </div>
+
+            <div class="text-lg md:text-2xl font-bold tracking-tight text-center flex-1 md:flex-none">
+                Tapestry Store
+            </div>
+
+            <div class="flex items-center space-x-3 md:space-x-5 text-sm font-medium">
+                <div class="hidden lg:flex items-center space-x-5">
+                    <a href="#" class="hover:text-gold transition">About</a>
+                    <a href="#" class="hover:text-gold transition">Blog</a>
+                    <a href="#" class="hover:text-gold transition">Contact us</a>
+                </div>
+
+                <div class="flex items-center space-x-3">
+                    <i data-lucide="user" class="w-5 h-5 cursor-pointer"></i>
+                    <i data-lucide="search" class="w-5 h-5 cursor-pointer"></i>
+                    <i data-lucide="shopping-bag" class="w-5 h-5 cursor-pointer"></i>
+                </div>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="hidden md:hidden border-b border-gray-100 bg-white px-4 py-4 space-y-3 text-sm font-medium">
+            <a href="#" class="block hover:text-gold transition">Home</a>
+            <a href="#" class="block hover:text-gold transition">Shops</a>
+            <a href="#" class="block hover:text-gold transition">Collections</a>
+            <a href="#" class="block hover:text-gold transition">About</a>
+            <a href="#" class="block hover:text-gold transition">Blog</a>
+            <a href="#" class="block hover:text-gold transition">Contact us</a>
+        </div>
+    </section>
+
+    <main>
+        <section class="relative h-[75vh] py-20 md:px-24 w-full flex items-center text-white">
+            <img src="./img/couch-with-flowers-it-coffee-table 1.png" class="absolute inset-0 w-full h-full object-cover filter brightness-50">
+            <div class="relative z-10 max-w-2xl">
+                <h1 class="text-6xl md:text-6xl font-bold mb-8">Our Story,<br>Woven in Threads</h1>
+                <p class="text-2xl mb-10">At Tapestry Store, we believe every thread carries a story. Our mission is to bring artistry, culture, and warmth into your living spaces through thoughtfully crafted designs.</p>
+                <button class="border-2 border-white bg-white text-black px-10 py-4 font-bold uppercase tracking-widest transition hover:bg-transparent hover:text-white">Explore Collection</button>
+            </div>
+        </section>
+
+        <section class="py-24 px-6 md:px-24">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+                <div>
+                    <span class="text-sm md:text-xl font-bold uppercase tracking-[0.3em] text-gray-400 mb-4 block">Our Journey</span>
+                    <h2 class="text-6xl font-bold mb-8">Crafting Stories Through Fabric</h2>
+                    <div class="space-y-6 text-sm md:text-xl leading-relaxed">
+                        <p>Our love for textiles began with a simple belief - that handmade pieces have the power to transform a house into a home.</p>
+                        <p>Each tapestry is thoughtfully designed and meticulously crafted by skilled artisans who pour their heart into every detail.</p>
+                        <p>From traditional techniques to modern designs, we blend heritage with creativity to bring you timeless pieces that last for generations.</p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="./img/Rectangle 6407.png" class="w-full shadow-2xl">
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 px-6 md:px-24">
+            <div class="text-center mb-16 relative">
+                <h2 class="relative text-6xl font-bold z-20">What We Stand For</h2>
+                <span class="text-[20rem] text-gray-200 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full uppercase font-extrabold z-10">
+                    Tapestry
+                </span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+                <template x-for="item in [
+                    {icon: 'heart', title: 'Handmade<br>Craftsmanship', desc: 'Every piece is handcrafted by skilled artisans with care and passion.'},
+                    {icon: 'leaf', title: 'Sustainable<br>Materials', desc: 'We use eco-friendly materials and responsible production practices.'},
+                    {icon: 'palette', title: 'Artistic<br>Expression', desc: 'Our designs celebrate creativity, culture, and timeless beauty.'},
+                    {icon: 'globe', title: 'Cultural<br>Heritage', desc: 'Inspired by traditions from around the world, woven into every thread.'}
+                ]">
+                    <div class="bg-gray-200 p-12 text-center shadow-sm hover:shadow-xl transition group cs-round">
+                        <div class="w-20 h-20 border-2 border-gray-500 bg-white rounded-full flex items-center justify-center mx-auto mb-4 group-hover:bg-gold transition">
+                            <i :data-lucide="item.icon" class="w-10 h-10"></i>
+                        </div>
+
+                        <h3 class="font-bold text-3xl mb-2" x-html="item.title"></h3>
+                        <p class="text-xl" x-text="item.desc"></p>
+                    </div>
+                </template>
+            </div>
+        </section>
+
+        <section class="relative py-20 md:px-24 w-full flex items-center text-white">
+            <img src="./img/Rectangle 6412.png" class="absolute inset-0 w-full h-full object-cover filter brightness-50">
+            <div class="relative z-10 max-w-2xl">
+                <h1 class="text-6xl md:text-6xl font-bold mb-8">Designed for<br>Beautiful Spaces</h1>
+                <p class="text-2xl mb-10">Our tapestries are more than decor - they are timeless pieces that bring character, texture, and warmth to your home.</p>
+                <button class="border-2 border-white bg-white text-black px-10 py-4 font-bold uppercase tracking-widest transition hover:bg-transparent hover:text-white">Explore Collection</button>
+            </div>
+        </section>
+
+        <section class="py-24 px-6 md:px-24 text-center bg-slate-200">
+            <span class="text-sm md:text-xl font-bold uppercase tracking-[0.3em] text-gray-400 mb-4 block text-center">Our Process</span>
+            <h2 class="text-6xl font-bold mb-20">From Concept to Creation</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="space-y-6 text-center flex flex-col items-center px-8">
+                    <div class="flex justify-center border-2 border-gray-500 w-20 h-20 rounded-full flex justify-center items-center"><i data-lucide="edit-3" class="w-10 h-10"></i></div>
+                    <h4 class="font-bold text-2xl">Design Concept</h4>
+                    <p class="text-sm md:text-xl text-gray-500">Every piece begins with a story and unique design.</p>
+                </div>
+                <div class="space-y-6 text-center flex flex-col items-center px-8">
+                    <div class="flex justify-center border-2 border-gray-500 w-20 h-20 rounded-full flex justify-center items-center"><i data-lucide="layers" class="w-10 h-10"></i></div>
+                    <h4 class="font-bold text-2xl">Material Selection</h4>
+                    <p class="text-sm md:text-xl text-gray-500">We select the finest yarns and natural materials.</p>
+                </div>
+                <div class="space-y-6 text-center flex flex-col items-center px-8">
+                    <div class="flex justify-center border-2 border-gray-500 w-20 h-20 rounded-full flex justify-center items-center"><i data-lucide="grid" class="w-10 h-10"></i></div>
+                    <h4 class="font-bold text-2xl">Hand Weaving</h4>
+                    <p class="text-sm md:text-xl text-gray-500">Skilled artisans bring the design to life using traditional tools.</p>
+                </div>
+                <div class="space-y-6 text-center flex flex-col items-center px-8">
+                    <div class="flex justify-center border-2 border-gray-500 w-20 h-20 rounded-full flex justify-center items-center"><i data-lucide="scissors" class="w-10 h-10"></i></div>
+                    <h4 class="font-bold text-2xl">Finishing Touches</h4>
+                    <p class="text-sm md:text-xl text-gray-500">Each piece is inspected and finished with care.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-24 bg-white px-6 md:px-24">
+            <span class="text-sm md:text-xl font-bold uppercase tracking-[0.3em] text-gray-400 mb-4 block text-center">Our Makers</span>
+            <h2 class="text-6xl font-bold text-center mb-16">The Hands Behind the Art</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="text-center group">
+                    <img src="./img/image 1009.png" class="w-full aspect-square object-cover mb-4 transition duration-700 shadow-lg">
+                    <h4 class="text-2xl font-bold mb-2">Master Weaver</h4>
+                    <p class="text-sm md:text-xl text-gray-400">30+ years of experience in traditional hand weaving.</p>
+                </div>
+                <div class="text-center group">
+                    <img src="./img/image 1010.png" class="w-full aspect-square object-cover mb-4 transition duration-700 shadow-lg">
+                    <h4 class="text-2xl font-bold mb-2">Design Specialist</h4>
+                    <p class="text-sm md:text-xl text-gray-400">Blending culture and creativity in every design.</p>
+                </div>
+                <div class="text-center group">
+                    <img src="./img/image 1011.png" class="w-full aspect-square object-cover mb-4 transition duration-700 shadow-lg">
+                    <h4 class="text-2xl font-bold mb-2">Finishing Expert</h4>
+                    <p class="text-sm md:text-xl text-gray-400">Ensuring every piece is perfect in every detail.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <section class="py-16 px-6 md:px-24">
+        <h2 class="text-6xl font-bold text-center mb-12">Follow Our Gram</h2>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+            <template x-for="img in ['Rectangle 39', 'Rectangle 40', 'Rectangle 43', 'Rectangle 44', 'Rectangle 76']">
+                <div class="relative group aspect-square overflow-hidden">
+                    <img :src="`./img/${img}.png`"
+                        class="w-full h-full object-cover transition duration-500 group-hover:scale-110">
+
+                    <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition">
+                        <i data-lucide="instagram" class="text-white w-8 h-8"></i>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </section>
+
+    <footer class="bg-[#121212] text-gray-400 py-20 px-6 md:px-24">
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-12 mb-16 border-b border-gray-800 pb-16">
+            <div class="md:col-span-1">
+                <h3 class="text-2xl font-bold text-white mb-6">Tapestry Store</h3>
+                <p class="text-sm md:text-xl leading-relaxed">Crafting luxury tapestries and home accents by global heritage and modern aesthetics, woven into every fiber.</p>
+                <div class="mt-8 flex gap-3 opacity-50 grayscale">
+                    <i data-lucide="credit-card" class="w-5"></i>
+                    <i data-lucide="wallet" class="w-5"></i>
+                    <i data-lucide="landmark" class="w-5"></i>
+                </div>
+            </div>
+            
+            <template x-for="menu in [
+                {title: 'Shop', items: ['Wall Tapestries', 'Pillow Covers', 'Throw Pillows', 'Custom Orders', 'Sale']},
+                {title: 'Help', items: ['Contact Us', 'Shipping & Delivery', 'Returns & Exchanges', 'Track Your Order', 'Size Guide']},
+                {title: 'Company', items: ['About Us', 'Blog', 'Wholesale', 'Affiliate Program']},
+                {title: 'Legal', items: ['Privacy Policy', 'Terms of Services', 'Refund Policy']}
+            ]">
+                <div>
+                    <h4 class="text-white font-bold mb-6 uppercase tracking-widest text-[10px]" x-text="menu.title"></h4>
+                    <ul class="space-y-3 text-[11px] font-medium">
+                        <template x-for="link in menu.items">
+                            <li><a href="#" class="hover:text-gold transition" x-text="link"></a></li>
+                        </template>
+                    </ul>
+                </div>
+            </template>
+        </div>
+
+        <div class="flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex space-x-6">
+                <i data-lucide="instagram" class="w-4 cursor-pointer hover:text-white transition"></i>
+                <i data-lucide="facebook" class="w-4 cursor-pointer hover:text-white transition"></i>
+                <i data-lucide="twitter" class="w-4 cursor-pointer hover:text-white transition"></i>
+                <i data-lucide="music-2" class="w-4 cursor-pointer hover:text-white transition"></i>
+            </div>
+            <p class="text-[9px] uppercase tracking-[0.3em] font-bold">© 2024 Tapestry Store Decor. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        
+        document.addEventListener("DOMContentLoaded", function () {
+            const menuBtn = document.getElementById("mobile-menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+            
+            menuBtn.addEventListener("click", function () {
+                mobileMenu.classList.toggle("hidden");
+            });
+            
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
